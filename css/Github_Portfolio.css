@@ -1,0 +1,80 @@
+main {
+    overflow: auto;
+    padding-bottom: 100px;
+  }
+
+  .Portfolio,
+.container-fluid {
+  display: inline-grid;
+  grid-template-columns: auto auto auto auto;
+  grid-template-rows: auto auto auto auto;
+  grid-row-gap: 25px;
+  width: 100%;
+  align-content: center;
+  align-self: center;
+  justify-items: auto;
+  justify-content: space-around;
+}
+
+#Work1 {
+    width: 1000px;
+    height:1200px;
+    background-image: url(../assets/BTG_Baki_Vs_Yasha_Crag_Ape_Redux.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:left;
+  }
+
+  #Work2 {
+    width: 1000px;
+    height:1200px;
+    background-image: url(../assets/Monster_Huntress_Vs_Anjanath.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:left 5em bottom 10px;
+  }
+
+  #Work3 {
+    width: 1000px;
+    height:1200px;
+    background-image: url(../assets/LeaveItToCleaver.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:right;
+  }
+
+  #Work4 {
+    width: 1000px;
+    height:1200px;
+    background-image: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:bottom 10px right 20px;
+  }
+
+  #Work5 {
+    width: 1000px;
+    height:1200px;
+    background-image: url(../assets/Cammy_Vs_Laura.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:left;
+  }
+
+  #Work6 {
+    width: 1000px;
+    height:1200px;
+    background-image: url(../assets/GG_SolBadGuy_Vs_KyKiske.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:center;
+  }
+
+  #Work7 {
+    width: 1000px;
+    height:1200px;
+    background-image: url(../assets/CorcoranGamingRepair2.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:center;
+  }
